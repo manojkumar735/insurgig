@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+
+PyJWT
+passlib
+bcrypt
+pydantic
+pydantic-settings
+python-multipart
+cryptography
+scikit-learn
+joblib
+
+requests
